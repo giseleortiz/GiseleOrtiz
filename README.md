@@ -61,12 +61,14 @@
       MVP de delivery sustentable. Coordinación de backlog, sprints en Notion, UX/UI y QA.
     </td>
     <td width="50%" valign="top" bgcolor="#4A044E">
-      <img src="https://img.shields.io/badge/EDTECH-4A044E?style=for-the-badge&labelColor=FF007F" alt="EdTech" />
+      <a href="https://skill-up-campus.vercel.app"><img src="https://img.shields.io/badge/EDTECH-4A044E?style=for-the-badge&labelColor=FF007F" alt="EdTech" /></a>
       <br /><br />
-      <strong>SkillUp Campus</strong><br />
-      <sub>PM y Frontend / UX-UI</sub>
+      <a href="https://skill-up-campus.vercel.app"><strong>SkillUp Campus</strong></a><br />
+      <sub>Project Manager · Frontend · UX/UI · Datos</sub>
       <br /><br />
-      Plataforma EdTech creada en equipo remoto. Coordinación de producto, diseño de interfaz y desarrollo frontend.
+      MVP EdTech con roles diferenciados para estudiantes, docentes y administradores. Lideré el alcance, sprints y entrega remota, integrando frontend y base de datos en producción.
+      <br /><br />
+      <a href="https://skill-up-campus.vercel.app"><strong>Ver demo en vivo →</strong></a>
     </td>
   </tr>
 </table>
