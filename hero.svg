@@ -1,1 +1,72 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="g" x2="1" y2="1">
+      <stop stop-color="#FF5CAD" />
+      <stop offset="1" stop-color="#FF007F" />
+    </linearGradient>
+    <radialGradient id="h">
+      <stop stop-color="#FF007F" stop-opacity=".55" />
+      <stop offset="1" stop-color="#FF007F" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="c">
+      <rect width="900" height="600" rx="22" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="900" height="600" fill="#0A0A0C" />
+    <circle cx="730" cy="180" r="260" fill="url(#h)" />
+    
+    <path d="M450 300L-600 600M450 300L-450 600M450 300L-300 600M450 300L-150 600M450 300L0 600M450 300L150 600M450 300L300 600M450 300L450 600M450 300L600 600M450 300L750 600M450 300L900 600M450 300L1050 600M450 300L1200 600M450 300L1350 600M450 300L1500 600M0 330H900M0 355H900M0 390H900M0 440H900M0 510H900M0 600H900" stroke="#FF007F" stroke-opacity=".22" />
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="6s" repeatCount="indefinite" />
+      <path d="M660 110l75 -37.5l75 37.5l-75 37.5z" fill="#FF8AC4" />
+      <path d="M660 110l75 37.5v75l-75 -37.5z" fill="url(#g)" />
+      <path d="M735 147.5l75 -37.5v75l-75 37.5z" fill="#4A044E" />
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="4s" repeatCount="indefinite" />
+      <path d="M610 60l30 -15l30 15l-30 15z" fill="#FF8AC4" />
+      <path d="M610 60l30 15v30l-30 -15z" fill="url(#g)" />
+      <path d="M640 75l30 -15v30l-30 15z" fill="#4A044E" />
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="5s" repeatCount="indefinite" />
+      <path d="M810 260l28 -14l28 14l-28 14z" fill="#FF8AC4" />
+      <path d="M810 260l28 14v28l-28 -14z" fill="url(#g)" />
+      <path d="M838 274l28 -14v28l-28 14z" fill="#4A044E" />
+    </g>
+    
+    <text x="48" y="84" font-size="32" fill="#FF007F" font-weight="700">Gisele Ortiz</text>
+    <text x="48" y="160" font-size="52" fill="#fff" font-weight="800">Productos digitales</text>
+    <text x="48" y="222" font-size="44" fill="#fff" font-weight="800">con visión y tecnología.</text>
+    <text x="48" y="274" font-size="26" fill="#D9C7D6" font-weight="400">Product Manager · Scrum Master · Dev</text>
+    
+    <path d="M300 326l12 12v130l-12-12zM48 456l12 12h252l-12-12z" fill="#4A044E" />
+    <rect x="48" y="326" width="252" height="130" fill="#1D1020" stroke="#FF007F" stroke-width="2" />
+    <text x="174" y="400" font-size="66" fill="#FF007F" font-weight="800" text-anchor="middle">107</text>
+    <text x="174" y="436" font-size="21" fill="#fff" text-anchor="middle">historias cerradas</text>
+    <path d="M576 326l12 12v130l-12-12zM324 456l12 12h252l-12-12z" fill="#4A044E" />
+    <rect x="324" y="326" width="252" height="130" fill="#1D1020" stroke="#FF007F" stroke-width="2" />
+    <text x="450" y="400" font-size="66" fill="#FF007F" font-weight="800" text-anchor="middle">8</text>
+    <text x="450" y="436" font-size="21" fill="#fff" text-anchor="middle">sprints</text>
+    <path d="M852 326l12 12v130l-12-12zM600 456l12 12h252l-12-12z" fill="#4A044E" />
+    <rect x="600" y="326" width="252" height="130" fill="#1D1020" stroke="#FF007F" stroke-width="2" />
+    <text x="726" y="400" font-size="66" fill="#FF007F" font-weight="800" text-anchor="middle">4</text>
+    <text x="726" y="436" font-size="21" fill="#fff" text-anchor="middle">proyectos destacados</text>
+    
+    <text x="48" y="512" font-size="17" fill="#D9C7D6">Las historias y sprints corresponden a NovaMarket PYME</text>
+    <rect x="48" y="534" width="80" height="44" rx="22" fill="#4A044E" stroke="#FF007F" />
+    <text x="88" y="563" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">IA</text>
+    <rect x="144" y="534" width="100" height="44" rx="22" fill="#4A044E" stroke="#FF007F" />
+    <text x="194" y="563" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">n8n</text>
+    <rect x="260" y="534" width="120" height="44" rx="22" fill="#4A044E" stroke="#FF007F" />
+    <text x="320" y="563" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">React</text>
+    <rect x="396" y="534" width="120" height="44" rx="22" fill="#4A044E" stroke="#FF007F" />
+    <text x="456" y="563" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">Astro</text>
+    <rect x="532" y="534" width="140" height="44" rx="22" fill="#4A044E" stroke="#FF007F" />
+    <text x="602" y="563" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">Node.js</text>
+    <rect x="688" y="534" width="160" height="44" rx="22" fill="#4A044E" stroke="#FF007F" />
+    <text x="768" y="563" font-size="21" fill="#fff" font-weight="600" text-anchor="middle">Selenium</text>
+  </g>
+</svg>
