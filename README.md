@@ -30,6 +30,36 @@
 
 ---
 
+## Dashboard de impacto
+
+<table width="100%">
+  <tr>
+    <td align="center" width="25%" bgcolor="#4A044E">
+      <h2>107</h2>
+      <sub>HISTORIAS DE USUARIO</sub>
+    </td>
+    <td align="center" width="25%" bgcolor="#0A0A0C">
+      <h2>8</h2>
+      <sub>SPRINTS COMPLETADOS</sub>
+    </td>
+    <td align="center" width="25%" bgcolor="#4A044E">
+      <h2>3</h2>
+      <sub>ROLES DE USUARIO</sub>
+    </td>
+    <td align="center" width="25%" bgcolor="#0A0A0C">
+      <h2>6</h2>
+      <sub>ÁREAS DEL EQUIPO</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="4" bgcolor="#F8F4F8">
+      <sub><strong>Productos y proyectos destacados</strong> &nbsp;·&nbsp; NovaMarket PYME · EcoBite · SkillUp Campus · TecLoHago</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Proyectos destacados
 
 <table width="100%">
