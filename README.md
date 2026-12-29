@@ -32,46 +32,41 @@
 
 ## Proyectos destacados
 
-<table>
+<table width="100%">
   <tr>
-    <td>
-      <a href="https://teclohago.net.ar"><img src="https://img.shields.io/badge/PROYECTO-FF007F?style=for-the-badge" alt="Proyecto" /></a>
-      <h3><a href="https://teclohago.net.ar">TecLoHago</a> · Fundadora y Dev</h3>
-      <strong>Mi propio espacio de soluciones digitales.</strong><br />
-      Servicios web, automatizaciones con IA y mentorías técnicas.
+    <td width="50%" valign="top" bgcolor="#4A044E">
+      <a href="https://teclohago.net.ar"><img src="https://img.shields.io/badge/PROYECTO-FF007F?style=for-the-badge&labelColor=4A044E" alt="Proyecto" /></a>
+      <br /><br />
+      <a href="https://teclohago.net.ar"><strong>TecLoHago</strong></a><br />
+      <sub>Fundadora y desarrolladora</sub>
+      <br /><br />
+      Mi propio espacio de soluciones digitales: servicios web, automatizaciones con IA y mentorías técnicas.
+    </td>
+    <td width="50%" valign="top" bgcolor="#0A0A0C">
+      <img src="https://img.shields.io/badge/PRODUCTO_DIGITAL-4A044E?style=for-the-badge&labelColor=FF007F" alt="Producto digital" />
+      <br /><br />
+      <strong>NovaMarket PYME</strong><br />
+      <sub>PM y Scrum Master</sub>
+      <br /><br />
+      107 historias de usuario cerradas en 8 sprints. E-commerce integral gestionado con Jira y Confluence.
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td>
-      <img src="https://img.shields.io/badge/PRODUCTO_DIGITAL-4A044E?style=for-the-badge" alt="Producto digital" />
-      <h3>NovaMarket PYME · PM y Scrum Master</h3>
-      <strong>107 historias de usuario cerradas en 8 sprints.</strong><br />
-      E-commerce integral gestionado con Jira y Confluence.
+    <td width="50%" valign="top" bgcolor="#0A0A0C">
+      <img src="https://img.shields.io/badge/IMPACTO_SUSTENTABLE-FF007F?style=for-the-badge&labelColor=4A044E" alt="Impacto sustentable" />
+      <br /><br />
+      <strong>EcoBite</strong><br />
+      <sub>Product Manager</sub>
+      <br /><br />
+      MVP de delivery sustentable. Coordinación de backlog, sprints en Notion, UX/UI y QA.
     </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/IMPACTO_SUSTENTABLE-FF007F?style=for-the-badge" alt="Impacto sustentable" />
-      <h3>EcoBite · Product Manager</h3>
-      <strong>Un MVP de delivery sustentable.</strong><br />
-      Coordiné backlog, sprints en Notion, UX/UI y QA.
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/EDTECH-4A044E?style=for-the-badge" alt="EdTech" />
-      <h3>SkillUp Campus · PM y Frontend / UX-UI</h3>
-      <strong>Una plataforma EdTech creada en equipo remoto.</strong><br />
-      Coordinación de producto, diseño de interfaz y desarrollo frontend.
+    <td width="50%" valign="top" bgcolor="#4A044E">
+      <img src="https://img.shields.io/badge/EDTECH-4A044E?style=for-the-badge&labelColor=FF007F" alt="EdTech" />
+      <br /><br />
+      <strong>SkillUp Campus</strong><br />
+      <sub>PM y Frontend / UX-UI</sub>
+      <br /><br />
+      Plataforma EdTech creada en equipo remoto. Coordinación de producto, diseño de interfaz y desarrollo frontend.
     </td>
   </tr>
 </table>
