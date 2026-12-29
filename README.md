@@ -35,20 +35,20 @@
 <table width="100%">
   <tr>
     <td align="center" width="25%" bgcolor="#4A044E">
-      <h2>107</h2>
-      <sub>HISTORIAS DE USUARIO</sub>
+      <h2>4</h2>
+      <sub>PRODUCTOS Y MVPs GESTIONADOS / LANZADOS</sub>
     </td>
     <td align="center" width="25%" bgcolor="#0A0A0C">
-      <h2>8</h2>
-      <sub>SPRINTS COMPLETADOS</sub>
+      <h2>107+</h2>
+      <sub>HISTORIAS DE USUARIO CERRADAS</sub>
     </td>
     <td align="center" width="25%" bgcolor="#4A044E">
-      <h2>3</h2>
-      <sub>ROLES DE USUARIO</sub>
+      <h2>12</h2>
+      <sub>SPRINTS COMPLETADOS</sub>
     </td>
     <td align="center" width="25%" bgcolor="#0A0A0C">
       <h2>6</h2>
-      <sub>ÁREAS DEL EQUIPO</sub>
+      <sub>ÁREAS MULTIDISCIPLINARIAS COORDINADAS</sub>
     </td>
   </tr>
   <tr>
@@ -68,9 +68,11 @@
       <a href="https://teclohago.net.ar"><img src="https://img.shields.io/badge/PROYECTO-FF007F?style=for-the-badge&labelColor=4A044E" alt="Proyecto" /></a>
       <br /><br />
       <a href="https://teclohago.net.ar"><strong>TecLoHago</strong></a><br />
-      <sub>Fundadora y desarrolladora</sub>
+      <sub>Emprendimiento propio · Desde jul. 2026</sub>
       <br /><br />
-      Mi propio espacio de soluciones digitales: servicios web, automatizaciones con IA y mentorías técnicas.
+      <strong>7</strong> líneas de servicio · <strong>2</strong> plataformas propias activas<br />
+      Servicios web, e-commerce, UX/UI, automatizaciones con IA, QA, soporte IT y mentorías 1 a 1.<br />
+      Infraestructura propia en Cloudflare, Vercel y NIC Argentina.
     </td>
     <td width="50%" valign="top" bgcolor="#0A0A0C">
       <img src="https://img.shields.io/badge/PRODUCTO_DIGITAL-4A044E?style=for-the-badge&labelColor=FF007F" alt="Producto digital" />
@@ -78,7 +80,9 @@
       <strong>NovaMarket PYME</strong><br />
       <sub>PM y Scrum Master</sub>
       <br /><br />
-      107 historias de usuario cerradas en 8 sprints. E-commerce integral gestionado con Jira y Confluence.
+      <strong>107</strong> historias cerradas · <strong>8</strong> sprints completados<br />
+      <strong>3</strong> roles de usuario: Comprador, Vendedor y Admin<br />
+      <strong>6</strong> áreas coordinadas · MVP en producción.
     </td>
   </tr>
   <tr>
@@ -88,7 +92,9 @@
       <strong>EcoBite</strong><br />
       <sub>Product Manager</sub>
       <br /><br />
-      MVP de delivery sustentable. Coordinación de backlog, sprints en Notion, UX/UI y QA.
+      <strong>8</strong> semanas planificadas · <strong>4</strong> sprints de 2 semanas<br />
+      <strong>6</strong> módulos MVP · <strong>2</strong> perfiles de usuario: Usuario y Local<br />
+      <strong>4</strong> fases: Bases &amp; Setup, Core Flow, Dashboard &amp; Integración, Hardening &amp; Demo.
     </td>
     <td width="50%" valign="top" bgcolor="#4A044E">
       <a href="https://skill-up-campus.vercel.app"><img src="https://img.shields.io/badge/EDTECH-4A044E?style=for-the-badge&labelColor=FF007F" alt="EdTech" /></a>
@@ -96,7 +102,9 @@
       <a href="https://skill-up-campus.vercel.app"><strong>SkillUp Campus</strong></a><br />
       <sub>Project Manager · Frontend · UX/UI · Datos</sub>
       <br /><br />
-      Plataforma EdTech con catálogo de cursos, aulas, seguimiento del progreso y certificados; con espacios para estudiantes, docentes y administradores. Acompañé la coordinación de alcance, prioridades y entregas hasta lograr una demo funcional.
+      <strong>1</strong> MVP EdTech completado y desplegado.<br />
+      Rol híbrido de Product Management con colaboración en Frontend y UX/UI.<br />
+      Gestión integral de backlog, sprints y documentación centralizada en Jira.
       <br /><br />
       <a href="https://skill-up-campus.vercel.app"><strong>Ver demo en vivo →</strong></a>
     </td>
