@@ -1,145 +1,85 @@
-<section style="
-  max-width: 1000px;
-  margin: 3rem auto;
-  padding: 3rem;
-  border-radius: 25px;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
-  color: #e0e0e0;
-  perspective: 1200px;
-  overflow: hidden;
-">
+<div align="center">
+  <img src="./hero.svg" width="100%" alt="Gisele Ortiz - Productos digitales con visión y tecnología" />
+</div>
 
-  <!-- Nombre y presentación -->
-  <div style="text-align:center; margin-bottom: 3rem; transform-style: preserve-3d;">
-    <h1 style="
-      font-size: 3rem;
-      background: linear-gradient(90deg, #6a11cb, #2575fc);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      letter-spacing: 1px;
-      text-shadow: 0 5px 15px rgba(0,0,0,0.6);
-      transform: translateZ(50px) rotateX(5deg);
-      transition: transform 0.5s;
-    ">Gisele Ortiz</h1>
-    <p style="
-      font-size: 1.2rem; 
-      max-width: 700px; 
-      margin:auto; 
-      line-height:1.6; 
-      color:#cfd8dc;
-      transform: translateZ(30px);
-    ">
-      Apasionada por el desarrollo web y la gestión ágil. Combino creatividad y técnica para construir soluciones escalables y eficientes.
-    </p>
-  </div>
+<br/>
 
-  <!-- Habilidades en tarjetas 3D -->
-  <div style="margin-bottom: 3rem; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; perspective: 800px;">
-    <div style="
-      background: linear-gradient(145deg, #1f2937, #2e3b4e);
-      border-radius: 15px;
-      padding: 1rem 2rem;
-      font-weight: 600;
-      color: #fff;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
-      transform: rotateY(-10deg) rotateX(5deg);
-      transition: transform 0.5s, box-shadow 0.5s;
-      cursor: pointer;
-    " onmouseover="this.style.transform='rotateY(0deg) rotateX(0deg) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.8)';" onmouseout="this.style.transform='rotateY(-10deg) rotateX(5deg) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.6)';">
-      JavaScript
-    </div>
-    <div style="
-      background: linear-gradient(145deg, #1f2937, #2e3b4e);
-      border-radius: 15px;
-      padding: 1rem 2rem;
-      font-weight: 600;
-      color: #fff;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
-      transform: rotateY(10deg) rotateX(-5deg);
-      transition: transform 0.5s, box-shadow 0.5s;
-      cursor: pointer;
-    " onmouseover="this.style.transform='rotateY(0deg) rotateX(0deg) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.8)';" onmouseout="this.style.transform='rotateY(10deg) rotateX(-5deg) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.6)';">
-      React
-    </div>
-    <div style="
-      background: linear-gradient(145deg, #1f2937, #2e3b4e);
-      border-radius: 15px;
-      padding: 1rem 2rem;
-      font-weight: 600;
-      color: #fff;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
-      transform: rotateY(-5deg) rotateX(5deg);
-      transition: transform 0.5s, box-shadow 0.5s;
-      cursor: pointer;
-    " onmouseover="this.style.transform='rotateY(0deg) rotateX(0deg) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.8)';" onmouseout="this.style.transform='rotateY(-5deg) rotateX(5deg) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.6)';">
-      HTML & CSS
-    </div>
-    <div style="
-      background: linear-gradient(145deg, #1f2937, #2e3b4e);
-      border-radius: 15px;
-      padding: 1rem 2rem;
-      font-weight: 600;
-      color: #fff;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
-      transform: rotateY(5deg) rotateX(-5deg);
-      transition: transform 0.5s, box-shadow 0.5s;
-      cursor: pointer;
-    " onmouseover="this.style.transform='rotateY(0deg) rotateX(0deg) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.8)';" onmouseout="this.style.transform='rotateY(5deg) rotateX(-5deg) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.6)';">
-      SQL & Sequelize
-    </div>
-    <div style="
-      background: linear-gradient(145deg, #1f2937, #2e3b4e);
-      border-radius: 15px;
-      padding: 1rem 2rem;
-      font-weight: 600;
-      color: #fff;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
-      transform: rotateY(-10deg) rotateX(0deg);
-      transition: transform 0.5s, box-shadow 0.5s;
-      cursor: pointer;
-    " onmouseover="this.style.transform='rotateY(0deg) rotateX(0deg) scale(1.1)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.8)';" onmouseout="this.style.transform='rotateY(-10deg) rotateX(0deg) scale(1)'; this.style.boxShadow='0 10px 25px rgba(0,0,0,0.6)';">
-      Agile & Kanban
-    </div>
-  </div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/gisele-ortiz-b0a833197/"><img src="https://img.shields.io/badge/Hablemos_por_LinkedIn-FF007F?style=for-the-badge&logo=linkedin&logoColor=white" alt="Hablemos por LinkedIn" /></a>
+  <a href="https://teclohago.net.ar"><img src="https://img.shields.io/badge/Conocé_TecLoHago-0A0A0C?style=for-the-badge&logo=googlechrome&logoColor=FF007F" alt="Conocé TecLoHago" /></a>
+</p>
 
-  <!-- GitHub Stats en 3D -->
-  <div style="text-align:center; transform-style: preserve-3d;">
-    <h2 style="font-size:1.8rem; color:#6a11cb; margin-bottom:1rem;">Actividad en GitHub</h2>
-    <div style="display:inline-block; transform: rotateX(10deg) rotateY(-10deg); transition: transform 0.5s;">
-      <img src="https://streak-stats.demolab.com?user=giseleortiz&theme=dark&hide_border=true&background=0f2027,203a43,2c5364" 
-           style="border-radius: 25px; max-width:100%; box-shadow: 0 15px 50px rgba(0,0,0,0.7); transition: transform 0.5s;" 
-           onmouseover="this.style.transform='translateZ(30px) rotateY(0deg)';" 
-           onmouseout="this.style.transform='translateZ(0px) rotateY(-10deg)';"
-           alt="GitHub Streak Stats"/>
-    </div>
-  </div>
+---
 
-</section>        SQL & Sequelize
-      </span>
-      <span style="background: #1f2937; color: #2575fc; padding: 0.7rem 1.2rem; border-radius: 12px; font-weight: 600; box-shadow: 0 4px 10px rgba(0,0,0,0.5); transition: transform 0.3s; cursor:pointer;">
-        Agile & Kanban
-      </span>
-    </div>
-  </div>
+## Cómo puedo sumar a tu equipo
 
-  <!-- Cursos y Certificaciones -->
-  <div style="margin-bottom: 2rem;">
-    <h2 style="font-size: 1.8rem; color:#6a11cb; border-bottom: 2px solid #2575fc; display:inline-block; padding-bottom:5px;">Cursos y Certificaciones</h2>
-    <ul style="margin-top:1rem; line-height:1.8; color:#cfd8dc; font-weight:500;">
-      <li>Fundamentals of Agile Operations – Agile Explorer</li>
-      <li>Team Leader – SkillsBuild</li>
-      <li>Neurociencias Aplicadas en Psicología Social – UNGS</li>
-      <li>Agile y Equipos Distribuidos – SkillsBuild</li>
-      <li>Certificación en JavaScript y Desarrollo Web</li>
-    </ul>
-  </div>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Producto</h3>
+      Ordeno requerimientos, priorizo el backlog y defino MVPs con foco en las personas usuarias.
+    </td>
+    <td width="33%" valign="top">
+      <h3>Entrega</h3>
+      Facilito Scrum y Kanban en equipos remotos, de la primera historia hasta el release.
+    </td>
+    <td width="33%" valign="top">
+      <h3>Tecnología</h3>
+      Hablo el idioma del equipo técnico: desarrollo web, QA y automatizaciones con IA.
+    </td>
+  </tr>
+</table>
 
-  <!-- GitHub Stats -->
-  <div style="text-align:center;">
-    <h2 style="font-size:1.8rem; color:#6a11cb; margin-bottom:1rem;">Actividad en GitHub</h2>
-    <img src="https://streak-stats.demolab.com?user=giseleortiz&theme=dark&hide_border=true&background=0f2027,203a43,2c5364" 
-         style="border-radius: 20px; max-width:100%; box-shadow: 0 6px 20px rgba(0,0,0,0.5);" 
-         alt="GitHub Streak Stats"/>
-  </div>
-</section>
+## Proyectos destacados
+
+### [TecLoHago](https://teclohago.net.ar) · Fundadora y Dev
+**Mi propio espacio de soluciones digitales.**
+Servicios web, automatizaciones con IA y mentorías técnicas.
+
+### NovaMarket PYME · PM y Scrum Master
+**107 historias de usuario cerradas en 8 sprints.**
+E-commerce integral gestionado con Jira y Confluence.
+
+### EcoBite · Product Manager
+**Un MVP de delivery sustentable.**
+Coordiné backlog, sprints en Notion, UX/UI y QA.
+
+### SkillUp Campus · PM y Frontend / UX-UI
+**Una plataforma EdTech creada en equipo remoto.**
+Coordinación de producto, diseño de interfaz y desarrollo frontend.
+
+---
+
+## Herramientas
+
+**Producto y agilidad**<br/>
+![Scrum](https://img.shields.io/badge/Scrum-FF007F?style=flat-square) ![Kanban](https://img.shields.io/badge/Kanban-FF007F?style=flat-square) ![Jira](https://img.shields.io/badge/Jira-0A0A0C?style=flat-square&logo=jira) ![Confluence](https://img.shields.io/badge/Confluence-0A0A0C?style=flat-square&logo=confluence) ![Notion](https://img.shields.io/badge/Notion-0A0A0C?style=flat-square&logo=notion) ![Figma](https://img.shields.io/badge/Figma-0A0A0C?style=flat-square&logo=figma)
+
+**Desarrollo y datos**<br/>
+![JavaScript](https://img.shields.io/badge/JavaScript-4A044E?style=flat-square&logo=javascript) ![React](https://img.shields.io/badge/React-4A044E?style=flat-square&logo=react) ![Astro](https://img.shields.io/badge/Astro-4A044E?style=flat-square&logo=astro) ![HTML5](https://img.shields.io/badge/HTML5-4A044E?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-4A044E?style=flat-square&logo=css3) ![Node.js](https://img.shields.io/badge/Node.js-4A044E?style=flat-square&logo=nodedotjs) ![Express](https://img.shields.io/badge/Express-4A044E?style=flat-square&logo=express) ![SQL](https://img.shields.io/badge/SQL_%26_Sequelize-4A044E?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-4A044E?style=flat-square&logo=mongodb)
+
+**QA y automatización**<br/>
+![Postman](https://img.shields.io/badge/Postman-0A0A0C?style=flat-square&logo=postman) ![Selenium](https://img.shields.io/badge/Selenium-0A0A0C?style=flat-square&logo=selenium) ![n8n](https://img.shields.io/badge/n8n-0A0A0C?style=flat-square&logo=n8n) ![Git](https://img.shields.io/badge/Git-0A0A0C?style=flat-square&logo=git)
+
+## Formación
+
+| Área | Credenciales |
+| :--- | :--- |
+| **Producto y agilidad** | Scrum Fundamentals (SFC) · Business Analysis (BAFC) · Product Management (Digital House) |
+| **Tecnología e IA** | IA y Automatización con n8n (UNC) · JavaScript y Web Full Stack |
+| **Liderazgo** | Dirección de Proyectos (UNC) · Team Leader y Equipos Distribuidos (SkillsBuild) |
+| **Universidad** | Tecnicatura Universitaria en Informática (UNGS, en curso) · Neurociencias y Psicología (UNGS) |
+
+---
+
+<div align="center">
+
+## ¿Tenés un producto para ordenar o lanzar?
+
+**[Escribime por LinkedIn](https://www.linkedin.com/in/gisele-ortiz-b0a833197/)** y lo conversamos.
+
+<sub>Buenos Aires, Argentina. Trabajo remoto.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF007F,50:4A044E,100:0A0A0C&height=100&section=footer" width="100%" alt="" />
+
+</div>
