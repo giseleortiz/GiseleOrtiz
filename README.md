@@ -96,7 +96,7 @@
       <a href="https://skill-up-campus.vercel.app"><strong>SkillUp Campus</strong></a><br />
       <sub>Project Manager · Frontend · UX/UI · Datos</sub>
       <br /><br />
-      MVP EdTech con roles diferenciados para estudiantes, docentes y administradores. Lideré el alcance, sprints y entrega remota, integrando frontend y base de datos en producción.
+      Plataforma EdTech con catálogo de cursos, aulas, seguimiento del progreso y certificados; con espacios para estudiantes, docentes y administradores. Acompañé la coordinación de alcance, prioridades y entregas hasta lograr una demo funcional.
       <br /><br />
       <a href="https://skill-up-campus.vercel.app"><strong>Ver demo en vivo →</strong></a>
     </td>
