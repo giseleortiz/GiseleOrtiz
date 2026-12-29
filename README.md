@@ -32,29 +32,49 @@
 
 ## Proyectos destacados
 
-### [TecLoHago](https://teclohago.net.ar) · Fundadora y Dev
+<table>
+  <tr>
+    <td>
+      <a href="https://teclohago.net.ar"><img src="https://img.shields.io/badge/PROYECTO-FF007F?style=for-the-badge" alt="Proyecto" /></a>
+      <h3><a href="https://teclohago.net.ar">TecLoHago</a> · Fundadora y Dev</h3>
+      <strong>Mi propio espacio de soluciones digitales.</strong><br />
+      Servicios web, automatizaciones con IA y mentorías técnicas.
+    </td>
+  </tr>
+</table>
 
-**Mi propio espacio de soluciones digitales.**
+<table>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/PRODUCTO_DIGITAL-4A044E?style=for-the-badge" alt="Producto digital" />
+      <h3>NovaMarket PYME · PM y Scrum Master</h3>
+      <strong>107 historias de usuario cerradas en 8 sprints.</strong><br />
+      E-commerce integral gestionado con Jira y Confluence.
+    </td>
+  </tr>
+</table>
 
-Servicios web, automatizaciones con IA y mentorías técnicas.
+<table>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/IMPACTO_SUSTENTABLE-FF007F?style=for-the-badge" alt="Impacto sustentable" />
+      <h3>EcoBite · Product Manager</h3>
+      <strong>Un MVP de delivery sustentable.</strong><br />
+      Coordiné backlog, sprints en Notion, UX/UI y QA.
+    </td>
+  </tr>
+</table>
 
-### NovaMarket PYME · PM y Scrum Master
-
-**107 historias de usuario cerradas en 8 sprints.**
-
-E-commerce integral gestionado con Jira y Confluence.
-
-### EcoBite · Product Manager
-
-**Un MVP de delivery sustentable.**
-
-Coordiné backlog, sprints en Notion, UX/UI y QA.
-
-### SkillUp Campus · PM y Frontend / UX-UI
-
-**Una plataforma EdTech creada en equipo remoto.**
-
-Coordinación de producto, diseño de interfaz y desarrollo frontend.
+<table>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/EDTECH-4A044E?style=for-the-badge" alt="EdTech" />
+      <h3>SkillUp Campus · PM y Frontend / UX-UI</h3>
+      <strong>Una plataforma EdTech creada en equipo remoto.</strong><br />
+      Coordinación de producto, diseño de interfaz y desarrollo frontend.
+    </td>
+  </tr>
+</table>
 
 ---
 
